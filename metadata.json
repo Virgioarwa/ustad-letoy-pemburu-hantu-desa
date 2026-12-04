@@ -1,0 +1,6 @@
+{
+  "name": "Ustad Letoy: Pemburu Hantu Desa",
+  "description": "Game aksi co-op 2D top-down bergaya low-poly kartun: bantu Ustad Letoy melindungi desa dari Pocong, Tuyul, dan Kuntilanak hingga waktu Subuh.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
