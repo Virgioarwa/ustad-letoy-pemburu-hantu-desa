@@ -16,8 +16,10 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-      - name: Pin esbuild for Vite 8
-        run: npm pkg set "devDependencies.esbuild=^0.28.0"
+      - name: Pin esbuild for Vite 8 and set Electron entry point
+        run: |
+          npm pkg set "devDependencies.esbuild=^0.28.0"
+          npm pkg set main=electron/main.js
       - name: Install dependencies
         shell: bash
         run: |
